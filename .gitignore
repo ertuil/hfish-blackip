@@ -1,5 +1,6 @@
 .vscode
 env
 db.db
+record.db
 ip.txt
 .env
